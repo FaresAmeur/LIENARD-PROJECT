@@ -17,9 +17,13 @@ Evaluation due 2027-05-28. Rule frozen: z(MVRV) < −0.5 → LONG.
 
 ## Verdicts (26-week)
 <!-- VERDICTS:START -->
-No verdict yet. Each one is computed automatically at its due date, published whatever the outcome, and anchored in Bitcoin.
+| Entry | Observation | LONG | FLAT | LONG − universe | LONG − FLAT |
+|---|---|---|---|---|---|
+| 001 | 2026-05-29 | -18.8 % | -26.2 % | +3.7 pts | +7.3 pts |
+| 002 | 2026-05-29 | -18.8 % | -26.2 % | +3.7 pts | +7.3 pts |
+| 003 | 2026-05-29 | -25.8 % | -32.1 % | +3.1 pts | +6.3 pts |
 
-Next due: 2026-11-27 (entries 001, 002, 003); 2027-01-15 (entry 004); 2027-01-29 (entry 005).
+Next due: 2027-01-15 (entry 004); 2027-01-29 (entry 005); 2027-02-05 (entry 006).
 
 Method fixed by protocol amendment v2.3 (`registry/protocol_amendment_v2_3.json`), declared before the first verdict: published entry price → Coin Metrics price on the due date, equal-weight baskets, gross returns, no success threshold. Entries 001 and 002 are subsets of 003 (same observation).
 <!-- VERDICTS:END -->

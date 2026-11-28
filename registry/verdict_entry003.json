@@ -1,0 +1,66 @@
+{
+  "type": "verdict",
+  "protocol": "R5 evaluation \u2014 protocol amendment v2.3",
+  "entry_file": "r5_log_entry003_extended.json",
+  "entry_sha256": "bf4157ab1c74ef8aac421d2db5bfc7e0d79f206d1fac4f3fb0e48ff0d36892a7",
+  "observation_date": "2026-05-29",
+  "eval_due": "2026-11-27",
+  "exit_price_source": "Coin Metrics Community API v4, PriceUSD, frequency=1d, time=eval_due",
+  "evaluated_utc": "2026-11-28T15:05:50.357308+00:00",
+  "assets": [
+    {
+      "asset": "BTC",
+      "signal_26w": "FLAT",
+      "entry_price": 76619.8666,
+      "exit_price": 59804.115107,
+      "return": -0.21947
+    },
+    {
+      "asset": "ETH",
+      "signal_26w": "LONG",
+      "entry_price": 2116.1683,
+      "exit_price": 1659.092153,
+      "return": -0.215992
+    },
+    {
+      "asset": "LTC",
+      "signal_26w": "LONG",
+      "entry_price": 53.4396,
+      "exit_price": 44.861623,
+      "return": -0.160517
+    },
+    {
+      "asset": "XRP",
+      "signal_26w": "FLAT",
+      "entry_price": 1.3578,
+      "exit_price": 0.94686,
+      "return": -0.302651
+    },
+    {
+      "asset": "ADA",
+      "signal_26w": "LONG",
+      "entry_price": 0.2458,
+      "exit_price": 0.148012,
+      "return": -0.397838
+    },
+    {
+      "asset": "DOGE",
+      "signal_26w": "FLAT",
+      "entry_price": 0.103,
+      "exit_price": 0.057571,
+      "return": -0.441061
+    }
+  ],
+  "summary": {
+    "n_assets": 6,
+    "n_long": 3,
+    "n_flat": 3,
+    "long_mean": -0.258116,
+    "flat_mean": -0.321061,
+    "universe_mean": -0.289588,
+    "long_minus_universe_pp": 3.15,
+    "long_minus_flat_pp": 6.29,
+    "long_hit_rate": 0.0
+  },
+  "sha256": "8e6034a4f0a1c1fac5adbf7a19f79393e9b052aeabc63ed62f3ecff36307fceb"
+}
