@@ -1,0 +1,70 @@
+{
+  "protocol": "R5 v2.1 \u2014 rule frozen (z<-0.5\u2192LONG)",
+  "prev_entry_sha256": "2eec28b803a9eea88033e15f1a1d0794fb8e5fd1ccfd1961f508c7359fa3fba3",
+  "created_utc": "2026-12-12T09:16:00.137152+00:00",
+  "inputs_file": "registry/inputs/r5_log_entry024_inputs.csv.gz",
+  "inputs_sha256": "cd80f536ab9e33b38bc7c9fc9a3366dde01f4dcc3719226f7d242cd85551a7a1",
+  "entries": [
+    {
+      "asset": "BTC",
+      "date": "2026-12-11",
+      "data_through": "2026-12-11",
+      "price": 46899.6117,
+      "mvrv": 0.919,
+      "z": -0.79,
+      "signal_26w": "LONG",
+      "eval_due": "2027-06-11"
+    },
+    {
+      "asset": "ETH",
+      "date": "2026-12-11",
+      "data_through": "2026-12-11",
+      "price": 1446.6727,
+      "mvrv": 0.769,
+      "z": -0.95,
+      "signal_26w": "LONG",
+      "eval_due": "2027-06-11"
+    },
+    {
+      "asset": "LTC",
+      "date": "2026-12-11",
+      "data_through": "2026-12-11",
+      "price": 38.653,
+      "mvrv": 0.547,
+      "z": -0.76,
+      "signal_26w": "LONG",
+      "eval_due": "2027-06-11"
+    },
+    {
+      "asset": "XRP",
+      "date": "2026-12-11",
+      "data_through": "2026-12-11",
+      "price": 0.7736,
+      "mvrv": 0.563,
+      "z": -0.31,
+      "signal_26w": "FLAT",
+      "eval_due": "2027-06-11"
+    },
+    {
+      "asset": "ADA",
+      "date": "2026-12-11",
+      "data_through": "2026-12-11",
+      "price": 0.125,
+      "mvrv": 0.388,
+      "z": -0.93,
+      "signal_26w": "LONG",
+      "eval_due": "2027-06-11"
+    },
+    {
+      "asset": "DOGE",
+      "date": "2026-12-11",
+      "data_through": "2026-12-11",
+      "price": 0.0472,
+      "mvrv": 0.435,
+      "z": -0.89,
+      "signal_26w": "LONG",
+      "eval_due": "2027-06-11"
+    }
+  ],
+  "sha256": "1f6038f7eb9474f3322dbe96f1ca69a4e25ba4a9c7a06664dc9bf0d7a24dcb67"
+}

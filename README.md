@@ -12,8 +12,8 @@ whose entries are timestamped in Bitcoin as they are made.
 
 ## Track record (prospective, tamper-evident)
 `registry/` — hash-chained entries (each embeds SHA-256 of predecessor), OpenTimestamps
-automation anchors every entry in Bitcoin. Current (entry 023, 2026-12-04): BTC, ETH, LTC, ADA, DOGE **LONG**; XRP **FLAT**.
-Evaluation due 2027-06-04. Rule frozen: z(MVRV) < −0.5 → LONG.
+automation anchors every entry in Bitcoin. Current (entry 024, 2026-12-11): BTC, ETH, LTC, ADA, DOGE **LONG**; XRP **FLAT**.
+Evaluation due 2027-06-11. Rule frozen: z(MVRV) < −0.5 → LONG.
 
 ## Verdicts (26-week)
 <!-- VERDICTS:START -->
